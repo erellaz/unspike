@@ -2,10 +2,10 @@
 
 Removes the diffraction spikes of stars from calibrated frames, before registration. It also works on stacked masters.
 
-![Before and after: the 8 brightest stars of a Red master, with and without their spikes](images/Unspike_before_after_Red.gif)
+![Before and after: the 8 brightest stars of a Red master, with and without their spikes](Unspike_before_after_Red.gif)
 
 The 8 brightest stars of a Red master, before and after Unspike 0.5, with *Work harder on the brightest stars* ticked.
-Same stretch in both images. [Open the animation](images/Unspike_before_after_Red.gif).
+Same stretch in both images. [Open the animation](Unspike_before_after_Red.gif).
 
 Unspike measures the spikes in each image: how many arms (4 or 6), at what angle, how wide and how bright. Then it
 subtracts them from each star. You do not have to enter anything about your telescope.
