@@ -1,5 +1,5 @@
 # Unspike for PixInsight
-[![DOI](https://zenodo.org/badge/github/1495538479.svg)](https://doi.org/10.5281/zenodo.25168475)
+[![DOI](https://zenodo.org/badge/github/1495538479.svg)](https://doi.org/10.5281/zenodo.25168475)  
 Removes the diffraction spikes of stars from calibrated frames, before registration. It also works on stacked masters.
 
 ![Before and after: the 8 brightest stars of a Red master, with and without their spikes](Unspike_before_after_Red.gif)
