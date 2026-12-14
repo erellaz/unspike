@@ -16,6 +16,8 @@ subtracts them from each star. You do not have to enter anything about your tele
 2. In PixInsight: **Script › Feature Scripts… › Add**, select that folder, then **Done**.
 3. The script is now in **Script › BlackRig › Unspike**.
 
+OR, for auto update:
+
 The URL to use for the PixInsight scripts automatic upload:
 
 https://raw.githubusercontent.com/erellaz/SatelliteTrailRemover/refs/heads/main/updates/
